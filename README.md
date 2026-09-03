@@ -39,19 +39,6 @@ all_repos = []
 page = 1
 per_page = 30
 
-language_colors = {
-    "Jupyter Notebook": "🟠",
-    "HTML": "🟠",
-    "CSS": "🟣",
-    "PHP": "🟣",
-    "JavaScript": "🟡",
-    "TypeScript": "🔵",
-    "Python": "🔵",
-    "C++": "🔴",
-    "C#": "🟢",
-    "C": "⚪️"
-}
-
 # Fetch all repos
 while True:
     response = requests.get(
@@ -140,7 +127,6 @@ for page_num in range(total_pages):
                 if main_lang != language:
                     print(f"Repo '{repo['name']}' language changed from {language} to {main_lang}")
                 language = main_lang
-        language_color = language_colors.get(language, "")
 
         # Handle fork info
         if repo['fork']:
@@ -164,7 +150,7 @@ for page_num in range(total_pages):
             fork_info = ""
 
         readme_content += f"### [{repo['name']}]({repo['html_url']})\n"
-        readme_content += f"{fork_info}  \n{language_color} {language if language else 'None'} • Created on {formatted_date}\n\n"
+        readme_content += f"{fork_info}  \n{language if language else 'None'} • Created on {formatted_date}\n\n"
 
         if index < len(page_repos) - 1:
             readme_content += "---\n\n"
