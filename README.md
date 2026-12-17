@@ -13,7 +13,7 @@ This project was last updated in December 2026 and is no longer maintained.
 For this script to run properly, you'll need the `requests` and `python-dotenv` modules. You can install them using the following command:
 
 ```bash
-pip3 install requests python-dotenv
+pip3 install -r requirements.txt
 ```
 
 For the script itself, you can copy the code directly from the repo_sort.py file above or the snippet below. It is also worth noting that this script is written to display repos by "date created" starting with the most recent.
