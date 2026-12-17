@@ -6,6 +6,8 @@ Okay maybe the world wouldn't look EXACTLY like that if you could sort your repo
 
 Even though this is a minor problem, I've created a lightweight script that uses your profile `README.md` to display your repos using alternative sorting methods.
 
+This project was last updated in December 2026 and is no longer maintained.
+
 ## Getting Started
 
 For this script to run properly, you'll need the `requests` and `python-dotenv` modules. You can install them using the following command:
